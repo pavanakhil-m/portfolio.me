@@ -13,7 +13,6 @@ const projects = [
     highlights: [
       "Built secure REST APIs using FastAPI",
       "Implemented bot subscription workflows and payment gateway integration",
-      "Designed scalable backend architecture with authentication and database integration",
     ],
     tech: ["FastAPI", "Razorpay", "SQLAlchemy", "MySQL/PostgreSQL", "JWT Auth", "Docker"],
     icon: CreditCard,
